@@ -5,3 +5,6 @@ def user(name):
     return '<h1>Hello, {}!</h1>'.format(name)
 <name> any thing in angular bracket will be dynamic part and can be passed as argument
 the dynamic component in url/routes will be string but flask support different data types i.e string,int,float and path The path type is a special string type that can include forward slashes
+
+------------------------------------------------------------------------------------
+Whenever the flask is run with Debug=True two modules i.e reloader and debugger are enabled by default
