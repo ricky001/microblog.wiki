@@ -12,3 +12,5 @@ When reloader is enabled flask watches all source file and restart the server if
 Debugger is web based tool apprears in browser when application raised the exception. This tool will transform into informative stack trace that allows to inspect source code
 -----------------------------------------------------------------------------------
 The operation that converts a template into a complete HTML page is called rendering
+
+The render_template() function invokes the Jinja2 template engine that comes bundled with the Flask framework. Jinja2 substitutes {{ ... }} blocks with the corresponding values, given by the arguments provided in the render_template() call
