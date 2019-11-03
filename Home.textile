@@ -10,4 +10,5 @@ the dynamic component in url/routes will be string but flask support different d
 Whenever the flask is run with Debug=True two modules i.e reloader and debugger are enabled by default
 When reloader is enabled flask watches all source file and restart the server if any file is changed
 Debugger is web based tool apprears in browser when application raised the exception. This tool will transform into informative stack trace that allows to inspect source code
- 
+-----------------------------------------------------------------------------------
+The operation that converts a template into a complete HTML page is called rendering
